@@ -37,12 +37,19 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+# Two jobs rather than one, so the deployment never asks for the upload before
+# GitHub has registered it. With both in one job, deploy-pages looked for the
+# artifact within a second of upload-pages-artifact finishing, and lost that
+# race often enough to matter: on 2026-11-19 and twice on 2026-12-08 it failed
+# with 'No artifacts named "github-pages" were found' while the artifact sat in
+# the same run, created one second earlier, and GitHub reported nothing wrong.
+# A second job starts only once the first has finished, which gives the upload
+# seconds to be listed instead of one. GitHub's own Pages starter workflows for
+# site generators are laid out the same way. What is published is unchanged:
+# the staging below is exactly as it was.
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Check out repository
@@ -92,6 +99,14 @@ jobs:
         with:
           path: _site
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
