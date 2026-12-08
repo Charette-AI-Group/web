@@ -143,6 +143,153 @@
     </div>
     <!-- /.row -->
 
+    <!-- Active Control Beam & Plate -->
+    <div class="card mb-4">
+      <div class="row no-gutters align-items-center">
+        <div class="col-md-3">
+          <img class="card-img" src="img/activeControlBeamPlateCard.png" alt="Active Control Beam &amp; Plate icon: a beam bent in its first mode with an actuator at its middle, and faintly behind it the larger bending before control">
+        </div>
+        <div class="col-md-9">
+          <div class="card-body">
+            <h3 class="card-title mb-1">Active Control Beam &amp; Plate</h3>
+            <p class="text-muted mb-3"><small>Ph.D. thesis, Mechanical Engineering, Universit&eacute; de Sherbrooke, 1995 &middot; Desktop application for Windows</small></p>
+            <p class="card-text">The companion to a Ph.D. thesis on reducing the sound radiated by vibrating beams and plates, by controlling their volume displacement with piezoelectric actuators and shaped PVDF film sensors. It rebuilds the thesis&rsquo;s models and recreates its figures &mdash; actuation, sensing, sound radiation, and the structure before and after control &mdash; for the thesis&rsquo;s own configurations or for a beam or plate you describe.</p>
+            <p class="mb-3">
+              <span class="h3 mb-0 downloadCount" data-repo="FrancoisCharette/activeControlBeamPlate" data-assets="\.(exe|zip)$">&mdash;</span>
+              <span class="text-muted">downloads</span>
+            </p>
+            <a href="https://francoischarette.github.io/bio/pubs/PhDthesis_EN.pdf" class="btn btn-primary">Read the Thesis</a>
+            <a href="https://francoischarette.github.io/bio/pubs/PhDthesis.pdf" class="btn btn-outline-primary" hreflang="fr" lang="fr">Th&egrave;se originale (fran&ccedil;ais)</a>
+            <a href="https://github.com/FrancoisCharette/activeControlBeamPlate/releases/latest" class="btn btn-outline-primary">Download</a>
+            <a href="https://github.com/FrancoisCharette/activeControlBeamPlate" class="btn btn-outline-secondary">Source on GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-md-9">
+        <h3 class="mt-2">The research</h3>
+        <p>At low frequencies, how much sound a thin vibrating structure radiates depends largely on its volume displacement: the net volume of air it pushes back and forth as a whole. Cancel that, and the radiated sound falls sharply, even though the structure itself keeps vibrating.</p>
+        <p>The thesis, <i>Active Control of the Volume Displacement of Planar Structures using Piezoelectric Transducers</i>, was completed at Universit&eacute; de Sherbrooke in September 1995. It developed variational models of piezoelectric actuation and of PVDF film sensing, verified them experimentally, and designed volume displacement sensors made of shaped PVDF film strips, for beams and for plates with arbitrary boundary conditions. Those sensors and actuators were then put to work in active control systems that minimize the structure&rsquo;s volume displacement.</p>
+
+        <h3 class="mt-4">The application</h3>
+        <p>The application follows the thesis&rsquo;s own structure: a Beam tab and a Plate tab, each with Configuration, Actuation, Sensing and Active Control. Every graph is worked out from the thesis&rsquo;s models &mdash; A.C.P.A. for the beam, and P.A.E.P. for the plate, which includes both actuators&rsquo; mass and stiffness &mdash; away from the interface, so the window stays responsive while it calculates. The thesis&rsquo;s own beams, plates and example frequencies are one choice away, and any configuration you type in works the same way. Each view below recreates figures from the thesis; click a screenshot to see it full size.</p>
+      </div>
+    </div>
+    <!-- /.row -->
+
+    <h4 class="mt-3 mb-3">On the beam</h4>
+    <div class="row">
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/activeControlBeamPlate/beamParameters.png"><img class="figure-img img-fluid rounded border" src="img/activeControlBeamPlate/beamParameters.png" width="1440" height="1025" alt="The Beam Parameters tab: dimensions, materials and end supports" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Beam &rsaquo; Configuration &rsaquo; Parameters.</b> Every dimension and material of the beam, its actuator and its sensor (Table 2.2), and six complex end springs, with one-click Free, Pinned, Roller or Clamped conditions and loss-factor damping.</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/activeControlBeamPlate/beamSchematic.png"><img class="figure-img img-fluid rounded border" src="img/activeControlBeamPlate/beamSchematic.png" width="1440" height="900" alt="The thesis's Figure 2.1: the beam with its actuator and sensor" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Beam &rsaquo; Configuration &rsaquo; Schematic.</b> The thesis&rsquo;s Figure 2.1, re-rendered at 600&nbsp;dpi from the original and drawn in the theme&rsquo;s colours, with its French labels keyed.</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/activeControlBeamPlate/beamActuation.png"><img class="figure-img img-fluid rounded border" src="img/activeControlBeamPlate/beamActuation.png" width="1440" height="1120" alt="The Beam Actuation tab: excitation, voltage, frequency band and the mean square velocity" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Beam &rsaquo; Actuation.</b> Asymmetric or symmetric excitation, the applied voltage and the frequency band, and the beam&rsquo;s mean square velocity from the A.C.P.A. model, as Figure 2.8 draws it.</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/activeControlBeamPlate/beamShapedSensor.png"><img class="figure-img img-fluid rounded border" src="img/activeControlBeamPlate/beamShapedSensor.png" width="1440" height="900" alt="The Shaped PVDF Sensor tab: a mode's strain, the film's shape and the filtered strain" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Beam &rsaquo; Sensing &rsaquo; Shaped PVDF Sensor.</b> A mode&rsquo;s strain, times the shape of a PVDF film cut to measure volume displacement, gives the strain the film integrates (Figures 3.3 to 3.6).</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/activeControlBeamPlate/beamPvdfOutput.png"><img class="figure-img img-fluid rounded border" src="img/activeControlBeamPlate/beamPvdfOutput.png" width="1440" height="1039" alt="The PVDF Sensor Output tab: two shaped films' voltages and the volume displacement" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Beam &rsaquo; Sensing &rsaquo; PVDF Sensor Output.</b> Two shaped films compared on a two-actuator beam: their voltages, and the volume displacement each one reports (Figures 3.9 and 3.12).</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/activeControlBeamPlate/beamAcousticRadiation.png"><img class="figure-img img-fluid rounded border" src="img/activeControlBeamPlate/beamAcousticRadiation.png" width="1440" height="1365" alt="The beam's Acoustic Radiation tab: radiation efficiencies, power, velocity and volume displacement before and after control" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Beam &rsaquo; Active Control &rsaquo; Acoustic Radiation.</b> Modal radiation efficiencies, and the sound power, radiation efficiency, velocity and volume displacement before and after a secondary actuator cancels the volume displacement (Figures 4.2 to 4.6).</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/activeControlBeamPlate/beamSideView.png"><img class="figure-img img-fluid rounded border" src="img/activeControlBeamPlate/beamSideView.png" width="1440" height="949" alt="The beam's Side View tab: levels, sound pressure over a quarter circle, and the deflection" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Beam &rsaquo; Active Control &rsaquo; Side View.</b> One frequency before and after control: the levels, the sound pressure over a quarter circle 1.2&nbsp;m above the baffled beam, and its deflection (Figures 4.17 to 4.22).</figcaption>
+        </figure>
+      </div>
+    </div>
+    <!-- /.row -->
+
+    <h4 class="mt-2 mb-3">On the plate</h4>
+    <div class="row">
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/activeControlBeamPlate/plateParameters.png"><img class="figure-img img-fluid rounded border" src="img/activeControlBeamPlate/plateParameters.png" width="1440" height="1221" alt="The Plate Parameters tab: Table 5.1 and the springs of the four edges" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Plate &rsaquo; Configuration &rsaquo; Parameters.</b> Table 5.1 as printed &mdash; the primary actuator, the secondary actuator and the plate side by side &mdash; and the transverse and rotational springs of all four edges.</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/activeControlBeamPlate/plateActuation.png"><img class="figure-img img-fluid rounded border" src="img/activeControlBeamPlate/plateActuation.png" width="1440" height="1092" alt="The Plate Actuation tab: mean square velocity and volume displacement by two models" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Plate &rsaquo; Actuation.</b> Mean square velocity and volume displacement over the band, by the static model of Kim et&nbsp;al. and by the P.A.E.P. model, which includes both actuators&rsquo; mass and stiffness (Figures 5.2 and 5.3).</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/activeControlBeamPlate/plateVolumeDisplacement.png"><img class="figure-img img-fluid rounded border" src="img/activeControlBeamPlate/plateVolumeDisplacement.png" width="1440" height="1219" alt="The Plate Volume Displacement tab: the shapes of the two PVDF strips and their signal" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Plate &rsaquo; Sensing &rsaquo; Volume Displacement.</b> Two PVDF strips shaped to measure the plate&rsquo;s volume displacement, and their signal against the plate&rsquo;s own (Figure 6.4).</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/activeControlBeamPlate/plateAcousticRadiation.png"><img class="figure-img img-fluid rounded border" src="img/activeControlBeamPlate/plateAcousticRadiation.png" width="1440" height="1239" alt="The plate's Acoustic Radiation tab: modal radiation efficiencies and radiated power before and after control" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Plate &rsaquo; Active Control &rsaquo; Acoustic Radiation.</b> The first five modes&rsquo; radiation efficiencies, and the power the clamped plate radiates before and after control (Figures 7.1 and 7.2).</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/activeControlBeamPlate/plateStructureViews.png"><img class="figure-img img-fluid rounded border" src="img/activeControlBeamPlate/plateStructureViews.png" width="1440" height="1313" alt="The plate's Structure Views tab: levels, pressure over a half circle and displacement contour maps" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Plate &rsaquo; Active Control &rsaquo; Structure Views.</b> One frequency before and after control: the levels, the pressure over a half circle at 1.2&nbsp;m, and the plate&rsquo;s displacement as contour maps with the actuators outlined (Figures 7.16 to 7.31).</figcaption>
+        </figure>
+      </div>
+    </div>
+    <!-- /.row -->
+
+    <div class="row">
+      <div class="col-md-9 mb-5">
+        <h3 class="mt-3">How faithful it is</h3>
+        <ul>
+          <li>The beam model reproduces the thesis&rsquo;s free-free natural frequencies (Table 2.3) within 0.1&nbsp;% and its simply supported ones (Table 2.1) within 0.3&nbsp;%, and Figure 2.8&rsquo;s levels off resonance</li>
+          <li>The plate model&rsquo;s first seven natural frequencies match Table 5.4 within 0.5&nbsp;%</li>
+          <li>Under control, the plate&rsquo;s radiated power comes out as the thesis&rsquo;s: about 20&nbsp;dB less below 200&nbsp;Hz off resonance, 55&nbsp;dB less at its first mode, and a rise near 465&nbsp;Hz where the secondary actuator lacks authority</li>
+          <li>At 125&nbsp;Hz the reduction in pseudo-power comes within 1&nbsp;dB of the thesis&rsquo;s Figure 7.16: 23.5&nbsp;dB, against 24.4</li>
+          <li>Every build is refused unless it reproduces the thesis&rsquo;s reductions on the beam at 100&nbsp;Hz and on the plate at 125&nbsp;Hz within 2&nbsp;dB</li>
+        </ul>
+        <p>Where it cannot match the thesis, it says so rather than hiding it. The thesis&rsquo;s measured figures can only be recreated from the model at their frequencies; the plate sensor&rsquo;s figure uses modelled modes where the thesis used measured ones; and the beam sensor&rsquo;s voltage sits a constant factor of about 1.37 below the thesis&rsquo;s, which the <a href="https://github.com/FrancoisCharette/activeControlBeamPlate/blob/main/docs/manual/README.md">user manual</a> discusses along with every tab.</p>
+
+        <h3 class="mt-4">Read the thesis</h3>
+        <ul>
+          <li><a href="https://francoischarette.github.io/bio/pubs/PhDthesis_EN.pdf"><i>Active Control of the Volume Displacement of Planar Structures using Piezoelectric Transducers</i></a> &mdash; English translation (PDF)</li>
+          <li><a href="https://francoischarette.github.io/bio/pubs/PhDthesis.pdf" hreflang="fr">The original thesis, in French</a> (PDF)</li>
+        </ul>
+        <p class="mb-2">Related publications:</p>
+        <ul>
+          <li>F. Charette, C. Guigou, A. Berry and G. Plantier, <a href="https://francoischarette.github.io/bio/pubs/1994_JASA_Asymmetric_Actuation_and_Sensing_of_a_Beam.pdf"><i>Asymmetric Actuation and Sensing of a Beam using Piezoelectric Materials</i></a>, J. Acoust. Soc. Am., vol.&nbsp;96(4), pp.&nbsp;2272&ndash;2283, October 1994 (PDF)</li>
+          <li>C. Guigou, A. Berry, F. Charette and J. Nicolas, <a href="https://francoischarette.github.io/bio/pubs/1996_ActaAcustica_Active_Control_of_Finite_Beam.pdf"><i>Active Control of Finite Beam Volume Velocity using Shaped PVDF Sensor</i></a>, Acta Acustica, vol.&nbsp;82(5), pp.&nbsp;772&ndash;783, 1996 (PDF)</li>
+          <li>F. Charette, A. Berry and C. Guigou, <a href="https://francoischarette.github.io/bio/pubs/1997_JIMSS_Dynamic_Effects_of_Piezoelectric_Actuators.pdf"><i>Dynamic Effects of Piezoelectric Actuators on the Vibrational Response of a Plate</i></a>, Journal of Intelligent Material Systems and Structures, vol.&nbsp;8(6), pp.&nbsp;513&ndash;524, June 1997 (PDF)</li>
+          <li>F. Charette, A. Berry and C. Guigou, <a href="https://francoischarette.github.io/bio/pubs/1998_JASA_Active_Control_of_Sound_Radiation_from_a_Plate.pdf"><i>Active Control of Sound Radiation from a Plate using a PVDF Volume Displacement Sensor</i></a>, J. Acoust. Soc. Am., vol.&nbsp;103(3), pp.&nbsp;1493&ndash;1503, March 1998 (PDF)</li>
+        </ul>
+        <p class="text-muted"><small>Active Control Beam &amp; Plate runs on Windows only: take the per-user installer, which needs no administrator rights, or the portable zip, from the GitHub release page.</small></p>
+      </div>
+    </div>
+    <!-- /.row -->
+
   </div>
   <!-- /.container -->
 
