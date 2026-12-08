@@ -115,15 +115,72 @@
     </div>
 
     <div class="row">
-      <div class="col-md-9 mb-5">
+      <div class="col-md-9">
         <h3 class="mt-2">The research</h3>
         <p>An overhead power-line conductor is a strand: wires wound helically around a core. When the line vibrates, the conductor bends back and forth, its wires slip against the core, and the friction between them turns part of the motion into heat. How much energy that internal friction can absorb is part of how a conductor behaves under vibration.</p>
         <p>The thesis, <i>Analysis of the Damping Characteristics of a Stranded Cable under Vibration</i>, was carried out at Universit&eacute; Laval for Hydro-Qu&eacute;bec&rsquo;s research institute, IREQ, and completed in April 1992. It developed a simplified single-layer strand model to compute the energy dissipated by friction between the wires and the core, with the relative displacement between wire and core determined from contact mechanics, and compared the predictions with tests on overhead transmission-line conductors in free-field conditions. Three models of the slip are worked through: Hardy&rsquo;s model, continuity of deformation, and compliance, which separates micro-slip from macro-slip. The thesis followed a 1990 report on the bending stiffness of a strand, <i lang="fr">Rigidit&eacute; transversale d&rsquo;un toron</i> (report SM-90-03).</p>
 
         <h3 class="mt-4">The application</h3>
-        <p>That work rested on Fortran programs written for DOS: seven from the 1990 report and six from the thesis. The 1990 sources and executables survived intact; the 1992 sources survived only as listings printed in the program manual, and were recovered from its WordPerfect file. Strand Slip brings all thirteen back as one application, with tabs that follow the thesis chapter by chapter, a plot and a result table for every run, and an export that writes the same files the original programs wrote, record for record.</p>
+        <p>That work rested on Fortran programs written for DOS: seven from the 1990 report and six from the thesis. The 1990 sources and executables survived intact; the 1992 sources survived only as listings printed in the program manual, and were recovered from its WordPerfect file. Strand Slip brings all thirteen back as one application, with tabs that follow the thesis chapter by chapter, a plot and a result table for every run, and an export that writes the same files the original programs wrote, record for record. The screenshots below show it on the strand of the thesis&rsquo;s own example; click one to see it full size.</p>
+      </div>
+    </div>
+    <!-- /.row -->
 
-        <h3 class="mt-4">How faithful it is</h3>
+    <div class="row">
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/strandSlip/strandNumericalEntries.png"><img class="figure-img img-fluid rounded border" src="img/strandSlip/strandNumericalEntries.png" width="1440" height="900" alt="The Strand tab's Numerical Entries: the strand's fifteen values and what follows from them" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Strand &rsaquo; Numerical Entries.</b> The fifteen values every program reads, filled in with the strand of the 1991 progress reports &mdash; 22 aluminium wires on a 13.53&nbsp;mm core &mdash; with what follows from them, and ENTRE.DAT as it will be written.</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/strandSlip/strandSchematics.png"><img class="figure-img img-fluid rounded border" src="img/strandSlip/strandSchematics.png" width="1440" height="900" alt="The Strand tab's Schematics: the strand between two posts, and its section" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Strand &rsaquo; Schematics.</b> The same strand drawn: the span between two posts under its sinusoidal deflection, and its section with every wire numbered.</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/strandSlip/noSlipFriction.png"><img class="figure-img img-fluid rounded border" src="img/strandSlip/noSlipFriction.png" width="1440" height="900" alt="The No Slip tab after FRICTION: the friction each wire needs to stay stuck, along the strand" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>No Slip &rsaquo; FRICTION.</b> The friction coefficient each wire needs to stay stuck to the core along the strand (equation 19), against the limit &plusmn;&mu;<sub>L</sub>.</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/strandSlip/constantRadiusOfCurvatureHardrhob.png"><img class="figure-img img-fluid rounded border" src="img/strandSlip/constantRadiusOfCurvatureHardrhob.png" width="1440" height="900" alt="The Constant Radius of Curvature tab after HARDRHOB" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Constant Radius of Curvature &rsaquo; HARDRHOB.</b> Hardy&rsquo;s model over one half lay length: the wire&rsquo;s displacement with and without slip, the macro-slip region shaded, and the first row of the thesis&rsquo;s table 6.1(b).</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/strandSlip/constantRadiusOfCurvatureZetarhobScreenOutput.png"><img class="figure-img img-fluid rounded border" src="img/strandSlip/constantRadiusOfCurvatureZetarhobScreenOutput.png" width="1440" height="900" alt="The Constant Radius of Curvature tab after ZETARHOB, showing the program's screen output" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Constant Radius of Curvature &rsaquo; ZETARHOB.</b> The compliance model at &rho;/&rho;<sub>c</sub> = 0.8, with the transition points of its micro-slip, beside the 1992 program&rsquo;s own screen output, in French.</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/strandSlip/sinusoidalDeflectionZetasin.png"><img class="figure-img img-fluid rounded border" src="img/strandSlip/sinusoidalDeflectionZetasin.png" width="1440" height="900" alt="The Sinusoidal Deflection tab after ZETASIN" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Sinusoidal Deflection &rsaquo; ZETASIN.</b> The compliance model along a sinusoidal deflection, over one half lay length starting 6.5 lay lengths from the origin.</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/strandSlip/bendingStiffness1990ReportSinus.png"><img class="figure-img img-fluid rounded border" src="img/strandSlip/bendingStiffness1990ReportSinus.png" width="1440" height="900" alt="The Bending Stiffness tab after SINUS: the strand's stiffness along X" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Bending Stiffness (1990 Report) &rsaquo; SINUS.</b> The strand&rsquo;s stiffness EI along X under a sinusoidal deflection, against its value with every wire stuck (dashed). At X = 2.5&nbsp;m it prints the 1991 report&rsquo;s 1671.24&nbsp;N&middot;m&sup2;.</figcaption>
+        </figure>
+      </div>
+      <div class="col-md-6 mb-4">
+        <figure class="figure mb-0">
+          <a href="img/strandSlip/bendingStiffness1990ReportSinusSummary.png"><img class="figure-img img-fluid rounded border" src="img/strandSlip/bendingStiffness1990ReportSinusSummary.png" width="1440" height="900" alt="The Bending Stiffness tab after SINUS, showing where each wire slips and the summary file" loading="lazy"></a>
+          <figcaption class="figure-caption"><b>Bending Stiffness (1990 Report) &rsaquo; SINUS.</b> Where each wire slips along the strand &mdash; stuck, or slipping with the demand above or below the friction limit &mdash; beside the summary file the program wrote, DONSIN.DAT, exactly as written.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <!-- /.row -->
+
+    <div class="row">
+      <div class="col-md-9 mb-5">
+        <h3 class="mt-3">How faithful it is</h3>
         <ul>
           <li>It prints the same digits as the results published in the February 1991 progress report</li>
           <li>Its engine agrees <b>bit for bit</b> with line-by-line transcriptions of the original Fortran</li>
