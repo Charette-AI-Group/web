@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1,
+  shrink-to-fit=no">
+  <meta name="description"
+    content="Free desktop app that records your voice, trains an AI voice clone on your own PC and lets you hear it say anything you type. Chatterbox, Coqui XTTS-v2 and F5-TTS, with a Québec French model. Windows.">
+  <meta name="author" content="Charette AI Group">
+  <title>Voice Cloning Workbench — Hear Your Own Voice Say Anything You Type | Charette AI Group</title>
+  <!-- Bootstrap core CSS -->
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom styles for this template -->
+  <link href="css/business-frontpage.css?v=3" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="appsDropdown" role="button"
+              data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Apps</a>
+            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="appsDropdown">
+              <a class="dropdown-item" href="saeCalculator.html">SAE Fractional Calculator</a>
+              <a class="dropdown-item" href="cloakClip.html">CloakClip</a>
+              <a class="dropdown-item" href="frwb.html">FRWB</a>
+              <a class="dropdown-item" href="pySPWB.html">pySPWB</a>
+              <a class="dropdown-item" href="structuralVibrationView.html">Structural Vibration View</a>
+              <a class="dropdown-item" href="wagerBook.html">Wager Book</a>
+              <a class="dropdown-item" href="voiceCloningWorkbench.html">Voice Cloning Workbench</a>
+              <a class="dropdown-item" href="rvBackupHelper.html">RV Backup Helper</a>
+              <a class="dropdown-item" href="htmlFontToolbar.html">HTML Font Toolbar</a>
+              <a class="dropdown-item" href="htmlTableToolbar.html">HTML Table Toolbar</a>
+              <a class="dropdown-item" href="printSection.html">Print Section</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="bg-primary pageBanner py-5 mb-5">
+    <div class="container h-100">
+      <div class="row h-100 align-items-center">
+        <div class="col-lg-12">
+          <h1 class="display-4 text-white mt-5 mb-2">Voice Cloning Workbench</h1>
+          <p class="lead mb-5">Hear your own voice say anything you type &mdash; trained and spoken on your own PC.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Content -->
+  <div class="container">
+
+    <div class="row">
+      <div class="col-md-8 mb-5">
+        <h2>Objective</h2>
+        <hr>
+        <p>Recording your voice is slow: every fluffed word means another take, and changing one sentence of a narration means recording it again. Modern AI voice models need very little to go on &mdash; from a few seconds to a couple of minutes of you reading aloud, they work out the pitch, timbre and manner of your voice, and can then read any text in it. <b>A cloned voice turns speaking into typing.</b></p>
+        <p><b>Voice Cloning Workbench</b> puts four of those models behind one simple, step-by-step window: record, choose a model, train, and listen. Everything runs on your own machine. There is no account, no cloud service and no subscription, and your recordings, your trained voices and everything they say stay in your Documents folder.</p>
+
+        <h3 class="mt-4">Who it is for</h3>
+        <ul>
+          <li><b>Anyone who narrates</b> &mdash; voice-overs for videos, slides and tutorials, where a changed sentence should mean retyping it rather than recording the whole take again</li>
+          <li><b>Anyone curious how they would sound in another language</b> &mdash; Coqui XTTS-v2 and Chatterbox can speak the other languages they know in your voice</li>
+          <li><b>French speakers from Qu&eacute;bec</b> &mdash; F5-TTS Qu&eacute;bec clones a voice that speaks with a Qu&eacute;bec accent, not a Parisian one</li>
+          <li><b>Anyone comparing voice models</b>, or learning what six seconds of audio gets you against two minutes, on their own hardware</li>
+        </ul>
+
+        <h2 class="mt-5">Features</h2>
+        <hr>
+
+        <h3 class="mt-4">Four tabs, left to right</h3>
+        <ul>
+          <li><b>1. Record Voice</b> &mdash; record yourself for a set number of seconds or minutes, reading the text on screen. A level meter and plain advice under it &mdash; <i>Good Level</i>, <i>Too Quiet</i>, <i>Too Loud</i> &mdash; get the volume right before anything is recorded</li>
+          <li><b>2. Choose Model</b> &mdash; pick a voice model and whether it runs on the NVIDIA graphics card or the processor, with each model&rsquo;s languages, how much recording it needs, and its licence shown beside it</li>
+          <li><b>3. Train Voice</b> &mdash; name the voice, tick the takes to learn from, and watch each step of the training as it happens</li>
+          <li><b>4. Test Voice</b> &mdash; type any text and hear it in your cloned voice, then compare the samples side by side, describe them, and keep the best in Favorite Samples</li>
+        </ul>
+
+        <h3 class="mt-4">Four voice models in one app</h3>
+        <ul>
+          <li><b>Chatterbox Multilingual</b> &mdash; 23 languages and an expressive delivery. MIT licensed, and everything it says carries an inaudible watermark marking it as AI-generated</li>
+          <li><b>Coqui XTTS-v2</b> &mdash; 17 languages, and it learns from all your takes. Non-commercial use only</li>
+          <li><b>F5-TTS v1</b> &mdash; very natural English and Chinese. Non-commercial use only</li>
+          <li><b>F5-TTS Qu&eacute;bec</b> &mdash; F5-TTS trained further on 12 hours of Qu&eacute;b&eacute;cois French, so the voice it clones speaks with a Qu&eacute;bec accent. Non-commercial use only</li>
+        </ul>
+
+        <h3 class="mt-4">Setup from inside the app</h3>
+        <ul>
+          <li><b>Install PyTorch</b> and <b>Install Model</b> are one button each on the Choose Model tab. The app picks the right PyTorch build for the computer &mdash; the GPU build when there is an NVIDIA card &mdash; and restarts by itself once the install is done</li>
+          <li>The models were never meant to share one installation, so the app offers them <b>in the order they were tested together</b>, and greys out a model whose turn has not come</li>
+          <li>Each model downloads its own files (1.4 to 3&nbsp;GB) the first time it is used, and keeps them</li>
+        </ul>
+
+        <h3 class="mt-4">What &ldquo;training&rdquo; means here</h3>
+        <p>The model listens to your recordings and works out a profile of your voice, which is saved with the voice so that speaking with it later is quick. The model itself is not changed, which is why it works from seconds of audio rather than hours. On a GPU, learning a voice takes seconds once the model is loaded; on a processor, a minute or two. Full fine-tuning of the model weights is not part of the app.</p>
+
+        <h3 class="mt-4">Your files, your machine</h3>
+        <p>Takes, trained voices and every spoken sample are ordinary files under <code>Documents\Voice Cloning Workbench</code>, and <b>Options &gt; File Locations</b> can keep any of them on a bigger drive. Each sample&rsquo;s description, voice and text are written into the WAV file itself, so they go with it wherever it is copied. The interface is in English or French, with light and dark themes.</p>
+
+        <h3 class="mt-4">Responsible use</h3>
+        <p>A cloned voice can say things its owner never said. That is the whole point, and it is also why the app is built for cloning your own. <b>Only clone your own voice, or the voice of someone who has agreed to it</b> &mdash; the Train Voice tab says so every time you use it. There is no telemetry, nothing you record is uploaded, and the only downloads are the ones you ask for: PyTorch and a model when you press their Install buttons, and the model&rsquo;s files the first time you use it.</p>
+
+        <h2 class="mt-5">Download</h2>
+        <hr>
+        <p>Free, and you do not need Python or anything else installed first. Version 0.9.1, for Windows 10 and 11.</p>
+        <a href="https://github.com/Charette-AI-Group/voiceCloningWorkbench/releases/latest" class="btn btn-primary">Download for Windows</a>
+        <a href="https://github.com/Charette-AI-Group/voiceCloningWorkbench" class="btn btn-secondary">Source on GitHub</a>
+        <p class="text-muted mt-3"><small>The button brings you to the GitHub release page: scroll down to the <b>Assets</b> section. Take <b>voiceCloningWorkbenchSetup-0.9.1.exe</b> (about 42&nbsp;MB) to install it, or <b>VoiceCloningWorkbench-0.9.1-portable.zip</b> (about 61&nbsp;MB) if you would rather unzip a folder and run <code>VoiceCloningWorkbench.exe</code> from it &mdash; somewhere you can write to, not Program Files, because PyTorch and the voice models install into that folder.</small></p>
+        <p class="text-muted"><small>The installer is <b>per-user</b>, so it asks for no administrator rights, and upgrading with a newer one keeps PyTorch and the models you installed. Neither download is code-signed, so the first time Windows may say it protected your PC: choose <b>More info</b>, then <b>Run anyway</b>. PyTorch and the voice models come afterwards, from inside the app: allow several gigabytes of disk space. An NVIDIA graphics card makes training and speaking many times faster; without one, they run on the processor. Every build is produced by a public workflow straight from the source, and checks itself before it is published.</small></p>
+      </div>
+      <div class="col-md-4 mb-5">
+        <img class="img-fluid rounded border" src="img/voiceCloningWorkbenchScreenshot.png" alt="The Test Voice tab: a cloned voice chosen, text to speak, and a list of spoken samples from three voices and three models">
+        <a href="https://charette-ai-group.github.io/voiceCloningWorkbench/" class="btn btn-primary btn-block mt-3">Visit the Voice Cloning Workbench Site</a>
+        <p class="text-muted text-center mt-2 mb-0"><small>Screenshots, a quick start and the downloads.</small></p>
+        <a href="https://github.com/Charette-AI-Group/voiceCloningWorkbench/releases/latest" class="btn btn-outline-primary btn-block mt-3">All Downloads</a>
+        <p class="text-muted text-center mt-2 mb-0"><small>Installer and portable folder.</small></p>
+        <a href="https://charette-ai-group.github.io/voiceCloningWorkbench/#manual" class="btn btn-outline-secondary btn-block mt-3">Read the Manual</a>
+        <p class="text-muted text-center mt-2 mb-0"><small>In English and French. Also on F1 inside the application.</small></p>
+      </div>
+    </div>
+    <!-- /.row -->
+
+    <div class="row">
+      <div class="col-md-12 mb-5">
+        <h2>Support This Work</h2>
+        <hr>
+        <p>Voice Cloning Workbench is free and open source. No ads, no account, no telemetry, and your voice never leaves your computer. That is how a tool that handles something as personal as your voice ought to work, and it is also why tools like it are hard to sustain: there is no data to sell and no subscription to bill, so nothing pays for the work behind them.</p>
+        <p>Most of that work is invisible. The AI models it brings together were never meant to share one installation, and each new release of one can break another: finding an install order that works for all four, testing it, and keeping it working as the libraries move is what makes the app&rsquo;s one-button installs possible. A donation, however small, pays for that attention, and for the next free tool.</p>
+        <p>If the app let you hear yourself say something you never had to record, please consider chipping in.</p>
+        <a href="https://www.paypal.com/donate/?hosted_button_id=FEM4WLD7LHY36" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Donate</a>
+        <p class="text-muted mt-3"><small>Secure payment through PayPal &mdash; no account required, and any amount is appreciated. Thank you for supporting independent, open source software.</small></p>
+      </div>
+    </div>
+    <!-- /.row -->
+
+  </div>
+  <!-- /.container -->
+
+  <!-- Footer -->
+  <footer class="py-5 bg-dark">
+    <div class="container">
+      <p class="m-0 text-center text-white">Copyright &copy; Charette AI Group, 2026</p>
+    </div>
+    <!-- /.container -->
+  </footer>
+
+  <!-- Bootstrap core JavaScript -->
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
