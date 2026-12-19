@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1,
+  shrink-to-fit=no">
+  <meta name="description"
+    content="Free desktop app that shows your PC's live network speed and connections, and records when your internet drops. Tells Wi-Fi or router drops apart from internet provider outages. Windows download.">
+  <meta name="author" content="Charette AI Group">
+  <title>NetScope — PC Network Activity and Dropouts Monitor | Charette AI Group</title>
+  <!-- Bootstrap core CSS -->
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom styles for this template -->
+  <link href="css/business-frontpage.css?v=3" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="appsDropdown" role="button"
+              data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Apps</a>
+            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="appsDropdown">
+              <a class="dropdown-item" href="saeCalculator.html">SAE Fractional Calculator</a>
+              <a class="dropdown-item" href="cloakClip.html">CloakClip</a>
+              <a class="dropdown-item" href="netScope.html">NetScope</a>
+              <a class="dropdown-item" href="frwb.html">FRWB</a>
+              <a class="dropdown-item" href="pySPWB.html">pySPWB</a>
+              <a class="dropdown-item" href="structuralVibrationView.html">Structural Vibration View</a>
+              <a class="dropdown-item" href="wagerBook.html">Wager Book</a>
+              <a class="dropdown-item" href="voiceCloningWorkbench.html">Voice Cloning Workbench</a>
+              <a class="dropdown-item" href="rvBackupHelper.html">RV Backup Helper</a>
+              <a class="dropdown-item" href="htmlFontToolbar.html">HTML Font Toolbar</a>
+              <a class="dropdown-item" href="htmlTableToolbar.html">HTML Table Toolbar</a>
+              <a class="dropdown-item" href="printSection.html">Print Section</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="bg-primary pageBanner py-5 mb-5">
+    <div class="container h-100">
+      <div class="row h-100 align-items-center">
+        <div class="col-lg-12">
+          <h1 class="display-4 text-white mt-5 mb-2">NetScope</h1>
+          <p class="lead mb-5">See your PC's network activity, and find out when and why your internet drops.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Content -->
+  <div class="container">
+
+    <div class="row">
+      <div class="col-md-8 mb-5">
+        <h2>Objective</h2>
+        <hr>
+        <p>When a video call freezes or a page will not load, it is hard to know why. Was it the Wi-Fi, the router, or the internet provider? And did it happen before, or only once? NetScope keeps checking, so you do not have to guess.</p>
+        <p>NetScope tests your router, Cloudflare (1.1.1.1) and Google (8.8.8.8) again and again. If the router still answers while the internet does not, the problem is past your router. If the router does not answer either, the problem is on your side: the PC, the Wi-Fi or the cable. At the same time, it shows how much data goes in and out of your PC, and which programs are connected.</p>
+
+        <h3 class="mt-4">What people use it for</h3>
+        <ul>
+          <li><b>Internet that drops</b> &mdash; see when it stopped, how long it was down, and which network you were using</li>
+          <li><b>Wi-Fi or provider?</b> &mdash; the Router Answering column shows if the problem was on your side or on the internet side</li>
+          <li><b>Slow downloads</b> &mdash; watch the live Receiving and Sending speed charts</li>
+          <li><b>Which program is busy</b> &mdash; see the programs that are connected, with names and addresses</li>
+          <li><b>Proof for your provider</b> &mdash; the dropouts log keeps a history of every dropout</li>
+        </ul>
+
+        <h2 class="mt-5">Features</h2>
+        <hr>
+        <p>Two tabs cover two ways of watching your network, and both show which Wi-Fi or Ethernet network your PC is using right now.</p>
+
+        <h3 class="mt-4">Activity Monitoring &mdash; live speed and connections</h3>
+        <ul>
+          <li>Live <b>Receiving</b> and <b>Sending</b> speed charts, in Kbps, for the adapter you choose or the one NetScope picks by itself</li>
+          <li>The <b>Active Connections</b> table lists which programs are connected, with the name of the other computer when it is known</li>
+          <li><b>Detailed Speeds (Admin)</b> adds the live Receiving and Sending speed of each connection, with the busiest connections at the top</li>
+          <li>This tab shows live information only; it does not write log files</li>
+        </ul>
+
+        <h3 class="mt-4">Dropouts Monitoring &mdash; when the internet stops</h3>
+        <ul>
+          <li>Continuous ping checks to your <b>Router</b>, <b>Cloudflare</b> (1.1.1.1) and <b>Google</b> (8.8.8.8)</li>
+          <li>A live ping chart with <b>light red bands</b> where the internet was down</li>
+          <li>A dropout starts after 2 failed rounds in a row, so one lost ping is not counted as a dropout</li>
+          <li>The <b>Dropouts</b> window lists every dropout with Start Time, End Time, Duration, <b>Network</b>, Router Answering and Note, and you can drag the column borders to change their width</li>
+          <li>Every test is saved to a daily CSV file, and every dropout to <code>netScope-dropouts.csv</code>, in <code>Documents\NetScope</code> by default. All files open in Excel</li>
+        </ul>
+
+        <h3 class="mt-4">Network indicator, settings and privacy</h3>
+        <ul>
+          <li>Both tabs always show the network in use, for example <code>Wi-Fi — NemoStarlink</code></li>
+          <li>The <b>Chart time window</b> setting chooses how many minutes the charts show: from 1 to 120 minutes, 5 by default</li>
+          <li><b>Light and dark themes</b>, following Windows by default</li>
+          <li><b>100% local and private</b>: no telemetry and no account. Log files stay on your PC</li>
+          <li>On Windows, an <b>installer</b> with a Start menu entry and no administrator rights needed &mdash; or the <b>portable single file</b>, with nothing to install at all</li>
+        </ul>
+
+        <h2 class="mt-5">Download</h2>
+        <hr>
+        <p>Free, open-source standalone application for Windows 10 and 11 &mdash; nothing else needs to be installed for it to run. Current version: 0.6.0.</p>
+        <a href="https://github.com/Charette-AI-Group/netScope/releases/latest" class="btn btn-primary">Download for Windows</a>
+        <a href="https://github.com/Charette-AI-Group/netScope" class="btn btn-secondary">Source on GitHub</a>
+        <p class="text-muted mt-3"><small>The button brings you to the GitHub release page: scroll down to the <b>Assets</b> section. Click <b>NetScopeSetup-0.6.0.exe</b> to install it properly, with a Start menu entry, an optional desktop shortcut and no administrator rights needed &mdash; or <b>NetScope.exe</b> to run a single file without installing anything.</small></p>
+        <p class="text-muted"><small>Windows may show a SmartScreen notice on first run because the download is unsigned; choose &ldquo;More info&rdquo;, then &ldquo;Run anyway&rdquo;.</small></p>
+      </div>
+      <div class="col-md-4 mb-5">
+        <img class="img-fluid rounded border" src="img/netScopeScreenshot.png" alt="NetScope Dropouts Monitoring tab with the live ping chart and red dropout bands">
+        <a href="https://charette-ai-group.github.io/netScope/" class="btn btn-primary btn-block mt-3">Visit the NetScope Site</a>
+        <p class="text-muted text-center mt-2 mb-0"><small>A quick start guide and the full user manual, tab by tab.</small></p>
+        <a href="https://github.com/Charette-AI-Group/netScope/releases/latest" class="btn btn-outline-primary btn-block mt-3">All Downloads</a>
+        <p class="text-muted text-center mt-2 mb-0"><small>The Windows installer and portable executable, with the notes for each version.</small></p>
+        <a href="https://charette-ai-group.github.io/netScope/#manual" class="btn btn-outline-secondary btn-block mt-3">Read the Manual</a>
+        <p class="text-muted text-center mt-2 mb-0"><small>Also inside the application, under Help &gt; User Manual.</small></p>
+      </div>
+    </div>
+    <!-- /.row -->
+
+    <div class="row">
+      <div class="col-md-12 mb-5">
+        <h2>Support This Work</h2>
+        <hr>
+        <p>NetScope is free, has no ads, collects nothing about you, and keeps your network data on your own machine. That is the way privacy tools ought to work, and it is also why they are hard to sustain: there is no data to sell and no subscription to bill, so nothing pays for the work behind them.</p>
+        <p>Small tools like this take real time to build and, more importantly, to keep alive. Operating systems change, security behaviour changes underneath them, bugs surface in real use, and features get added because someone asked. A donation, however small, is what makes that continued attention possible &mdash; and it directly funds the next free tool as well as the upkeep of this one.</p>
+        <p>If NetScope saved you a worry or a wasted hour, please consider chipping in. It genuinely makes the difference between a project that keeps improving and one that quietly stops.</p>
+        <a href="https://www.paypal.com/donate/?hosted_button_id=FEM4WLD7LHY36" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Donate</a>
+        <p class="text-muted mt-3"><small>Secure payment through PayPal &mdash; no account required, and any amount is appreciated. Thank you for supporting independent, privacy-respecting software.</small></p>
+      </div>
+    </div>
+    <!-- /.row -->
+
+  </div>
+  <!-- /.container -->
+
+  <!-- Footer -->
+  <footer class="py-5 bg-dark">
+    <div class="container">
+      <p class="m-0 text-center text-white">Copyright &copy; Charette AI Group, 2026</p>
+    </div>
+    <!-- /.container -->
+  </footer>
+
+  <!-- Bootstrap core JavaScript -->
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
