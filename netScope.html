@@ -83,7 +83,7 @@
 
         <h2 class="mt-5">Features</h2>
         <hr>
-        <p>Two tabs cover two ways of watching your network, and both show which Wi-Fi or Ethernet network your PC is using right now.</p>
+        <p>Three tabs cover three ways of watching your network. Activity Monitoring and Dropouts Monitoring also show which Wi-Fi or Ethernet network your PC is using right now.</p>
 
         <h3 class="mt-4">Activity Monitoring &mdash; live speed and connections</h3>
         <ul>
@@ -102,9 +102,25 @@
           <li>Every test is saved to a daily CSV file, and every dropout to <code>netScope-dropouts.csv</code>, in <code>Documents\NetScope</code> by default. All files open in Excel</li>
         </ul>
 
+        <h3 class="mt-4">Logs Review &mdash; look back at saved log files</h3>
+        <ul>
+          <li>The list on the left shows your saved daily log files, newest first. Check one or more files to graph them together</li>
+          <li><b>Open Files...</b> lets you add log files from another folder</li>
+          <li>A summary line shows how many files, tests and dropouts are loaded, and the average ping for your router, Cloudflare and Google</li>
+          <li>Saved dropouts appear as <b>light red bands</b> on the chart, so you can find them again later without opening Excel</li>
+        </ul>
+
+        <h3 class="mt-4">Zoom and pan the charts</h3>
+        <ul>
+          <li>Every chart has the same zoom buttons on the top right: <b>Reset Zoom</b>, <b>Zoom In</b>, <b>Zoom Out</b> and <b>Pan</b></li>
+          <li><b>Zoom In</b> is on by default: drag across a part of the chart to zoom into that time</li>
+          <li><b>Zoom Out</b> shows more time, and <b>Pan</b> lets you drag the chart sideways to move along the time</li>
+          <li>While a chart is zoomed, its background turns light green and <b>Reset Zoom</b> turns green. Click <b>Reset Zoom</b>, or double-click the chart, to see the full time again</li>
+        </ul>
+
         <h3 class="mt-4">Network indicator, settings and privacy</h3>
         <ul>
-          <li>Both tabs always show the network in use, for example <code>Wi-Fi — NemoStarlink</code></li>
+          <li>Activity Monitoring and Dropouts Monitoring always show the network in use, for example <code>Wi-Fi — NemoStarlink</code></li>
           <li>The <b>Chart time window</b> setting chooses how many minutes the charts show: from 1 to 120 minutes, 5 by default</li>
           <li><b>Light and dark themes</b>, following Windows by default</li>
           <li><b>100% local and private</b>: no telemetry and no account. Log files stay on your PC</li>
@@ -113,14 +129,14 @@
 
         <h2 class="mt-5">Download</h2>
         <hr>
-        <p>Free, open-source standalone application for Windows 10 and 11 &mdash; nothing else needs to be installed for it to run. Current version: 0.6.0.</p>
+        <p>Free, open-source standalone application for Windows 10 and 11 &mdash; nothing else needs to be installed for it to run. Current version: 0.7.0.</p>
         <a href="https://github.com/Charette-AI-Group/netScope/releases/latest" class="btn btn-primary">Download for Windows</a>
         <a href="https://github.com/Charette-AI-Group/netScope" class="btn btn-secondary">Source on GitHub</a>
-        <p class="text-muted mt-3"><small>The button brings you to the GitHub release page: scroll down to the <b>Assets</b> section. Click <b>NetScopeSetup-0.6.0.exe</b> to install it properly, with a Start menu entry, an optional desktop shortcut and no administrator rights needed &mdash; or <b>NetScope.exe</b> to run a single file without installing anything.</small></p>
+        <p class="text-muted mt-3"><small>The button brings you to the GitHub release page: scroll down to the <b>Assets</b> section. Click <b>NetScopeSetup-0.7.0.exe</b> to install it properly, with a Start menu entry, an optional desktop shortcut and no administrator rights needed &mdash; or <b>NetScope.exe</b> to run a single file without installing anything.</small></p>
         <p class="text-muted"><small>Windows may show a SmartScreen notice on first run because the download is unsigned; choose &ldquo;More info&rdquo;, then &ldquo;Run anyway&rdquo;.</small></p>
       </div>
       <div class="col-md-4 mb-5">
-        <img class="img-fluid rounded border" src="img/netScopeScreenshot.png" alt="NetScope Dropouts Monitoring tab with the live ping chart and red dropout bands">
+        <img class="img-fluid rounded border" src="img/netScopeScreenshot.png" alt="NetScope Dropouts Monitoring tab with the live ping chart, red dropout bands and the zoom buttons">
         <a href="https://charette-ai-group.github.io/netScope/" class="btn btn-primary btn-block mt-3">Visit the NetScope Site</a>
         <p class="text-muted text-center mt-2 mb-0"><small>A quick start guide and the full user manual, tab by tab.</small></p>
         <a href="https://github.com/Charette-AI-Group/netScope/releases/latest" class="btn btn-outline-primary btn-block mt-3">All Downloads</a>
